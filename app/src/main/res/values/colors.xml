@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- CMYK Logo Brand Colors -->
+    <color name="cmyk_cyan">#00ADEF</color>
+    <color name="cmyk_magenta">#ED008C</color>
+    <color name="cmyk_yellow">#ffd300</color>
+    <color name="cmyk_black">#231F20</color>
+
+    <!-- Premium Sky Blue & White Theme Color Palette -->
+    <color name="premium_primary">@color/cmyk_cyan</color> <!-- Blue/Cyan Accent -->
+    <color name="premium_cyan">@color/cmyk_cyan</color> <!-- Blue/Cyan Accent -->
+    <color name="premium_background_start">@color/cmyk_cyan</color> <!-- Cyan Start -->
+    <color name="premium_background_end">@color/white</color> <!-- White End -->
+    <color name="premium_card_bg">@color/white</color> <!-- White Card Surfaces -->
+    <color name="premium_input_bg">#1600ADEF</color> <!-- Translucent Light Blue Input background -->
+    <color name="premium_stroke">#F1F5F9</color> <!-- Light grey border stroke -->
+
+    <!-- Splash/Theme Colors -->
+    <color name="splash_bg_start">@color/cmyk_cyan</color>
+    <color name="splash_bg_end">@color/white</color>
+    <color name="text_primary">#0F172A</color> <!-- Slate 900 (Dark charcoal) -->
+    <color name="text_secondary">#475569</color> <!-- Slate 600 (Medium grey) -->
+    <color name="cmyk_yellow_text">@color/cmyk_yellow</color>
+    <color name="cmyk_magenta_text">@color/cmyk_magenta</color>
+    <color name="cmyk_cyan_text">@color/cmyk_cyan</color>
+    <color name="cmyk_black_text">@color/cmyk_black</color>
+</resources>

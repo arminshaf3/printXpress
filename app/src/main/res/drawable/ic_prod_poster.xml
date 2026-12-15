@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Poster border and background -->
+    <path
+        android:fillColor="#1FED008C"
+        android:strokeColor="#ED008C"
+        android:strokeWidth="1.5"
+        android:pathData="M4,2h16c1.1,0 2,0.9 2,2v16c0,1.1 -0.9,2 -2,2H4c-1.1,0 -2,-0.9 -2,-2V4C2,2.9 2.9,2 4,2z"/>
+    <!-- Sun -->
+    <path
+        android:fillColor="#00ADEF"
+        android:pathData="M16.5,8.5c0,1.1 -0.9,2 -2,2s-2,-0.9 -2,-2s0.9,-2 2,-2S16.5,7.4 16.5,8.5z"/>
+    <!-- Mountains -->
+    <path
+        android:fillColor="#ED008C"
+        android:pathData="M5,18l4.5,-6l3.5,4.5l2.5,-3l3.5,4.5z"/>
+</vector>

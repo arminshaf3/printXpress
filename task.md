@@ -1,0 +1,53 @@
+# Tasks - Order Tracking & Redesign Implementation
+
+- [x] Update database helper to Version 5 with shipping address and avatar image path columns (`DatabaseHelper.java`)
+- [x] Create stepper circle shape drawables (`circle_active.xml`, `circle_completed.xml`, `circle_inactive.xml`)
+- [x] Implement scheduling selection UI in order placement layout (`activity_place_order.xml`)
+- [x] Implement date/time picking logic and address pre-population in `PlaceOrderActivity.java`
+- [x] Completely redesign the order card layout to support Collapsed/Expanded states (`item_order_card.xml`)
+- [x] Create explicit activities for profile updates (`EditProfileActivity.java`, `activity_edit_profile.xml`)
+- [x] Create explicit activities for security password updates (`ChangePasswordActivity.java`, `activity_change_password.xml`)
+- [x] Add Activity entries in the Android Manifest file (`AndroidManifest.xml`)
+- [x] Implement sequential order numbering and collapsible click listeners with rotation animations in `MainActivity.java`
+- [x] Implement Profile Photo Add & Delete gallery logic and image file caching in `EditProfileActivity.java`
+- [x] Bind and render custom avatars or default silhouette shapes in `MainActivity.java`
+- [x] Enhance shipping address options prominence (styling, helper text, and icons) in `activity_edit_profile.xml` and `activity_place_order.xml`
+- [x] Implement automatic error clearing timeout and field reset on login failure in `LoginActivity.java`
+- [x] Replace curved revert back arrow with theme's default straight back navigation arrow in `activity_edit_profile.xml` and `activity_change_password.xml`
+- [x] Dynamically toggle photo dialog options between "Add Profile Photo" and "Edit Profile Photo"/"Delete Current Photo" based on photo presence
+- [x] Implement password strength check in `RegisterActivity.java` requiring letters and numbers
+- [x] Remove Reschedule and Simulate buttons from order detail cards (`item_order_card.xml`, `MainActivity.java`)
+- [x] Redesign Cancel button into a premium pill-shaped translucent button aligned horizontally with pricing
+- [x] Rename profile option from "Account Information" to "Edit Profile" and change icon to pencil (`ic_edit.xml`) in `tab_profile.xml`
+- [x] Build custom icon-based adapter for the profile photo options dialog showing add/edit pencil icon next to photo options
+- [x] Design custom confirmation card layout (`dialog_confirm_cancel.xml`) with warning details and outline/danger pill buttons
+- [x] Design custom photo options dialog list wrapper layout (`dialog_profile_photo_options.xml`) with rounded card edges
+- [x] Bind and inflate custom card layouts in both `MainActivity.java` and `EditProfileActivity.java` with transparent backgrounds
+- [x] Add click listeners to profile avatar container and camera overlay on the main Profile tab to launch EditProfileActivity
+- [x] Completely redesign Guidelines area with rich circular icon backdrops (`activity_guidance.xml`, `tab_guidelines.xml`)
+- [x] Redesign FAQ area with custom collapsible accordion cards (`activity_faq.xml`, `tab_guidelines.xml`)
+- [x] Implement collapsible click listeners and rotation animations in `FaqActivity.java`
+- [x] Implement direct contact action buttons (Email Support / Call Hotline) in Guidelines screen (`GuidanceActivity.java`)
+- [x] Remove camera icon overlay completely from both the Profile tab (`tab_profile.xml`) and Edit Profile activity (`activity_edit_profile.xml`)
+- [x] Decouple save success from identical field-value SQLite update checks to ensure photo deletions always persist
+- [x] Add default avatar placeholder configuration on activity startup if image path in database is empty
+- [x] Redesign print catalog product cards to match the ticket-style Offers tab card layout (`item_product_card.xml`)
+- [x] Fix compilation issues due to missing `ic_logo` drawable by redirecting logo references to `@drawable/logo`
+- [x] Change the launcher icon of the app to show `@drawable/logo` (`AndroidManifest.xml`)
+- [x] Fix Action Bar titles showing generic "PrintXpress" app labels at runtime by setting titles in Java (`ProductsActivity.java`, `FaqActivity.java`, `GuidanceActivity.java`, `SettingsActivity.java`)
+- [x] Physically delete custom profile image files (`avatar_userId.jpg`) from internal storage on profile photo deletion save
+- [x] Replace the default MaterialToolbar header in Print Catalog with a custom floating header card matching the tab orders design (`activity_products.xml`, `ProductsActivity.java`)
+- [x] Clear Android's ImageView bitmap Uri and Drawable caches before loading or clearing profile photos to prevent UI rendering of stale images
+- [x] Automatically update the Profiles navigation bar item icon with a square-cropped circular BitmapDrawable of the user's custom photo, resetting to standard silhouette on photo deletion (`MainActivity.java`)
+- [x] Asynchronously clear the bottom navigation item's image view tint list using posted runnables to allow full-color photo rendering, refreshing on every selection change (`MainActivity.java`)
+- [x] Set DrawerLayout background to `main_activity_background` and main ConstraintLayout to transparent to resolve the black bar underneath the bottom nav card (`activity_main.xml`)
+- [x] Automatically clear text validation error messages after 3 seconds across Register, Forgot Password, Change Password, and Edit Profile screens to keep input forms clean
+- [x] Set background of NavigationView sidebar to `main_activity_background` to ensure premium gradient styling flows seamlessly and text is completely readable (`activity_main.xml`)
+- [x] Force light theme app-wide programmatically on launch to disable dark mode inversions from distorting colors and elements (`LoginActivity.java`)
+- [x] Align Products activity bottom navigation bar exactly to Main Activity alignment by migrating its layout structure to ConstraintLayout with 16dp margins (`activity_products.xml`, `ProductsActivity.java`)
+- [x] Bind circular custom photo crop updates to Products activity bottom navigation bar to match Main Activity's profile icon sync (`ProductsActivity.java`)
+- [x] Animate tab changes smoothly using TransitionManager delayed layout animations when switching main bottom navigation views (`MainActivity.java`)
+- [x] Fix text visibility and focused black background issues for dropdown Select inputs on Place Order screen by setting dark textColor and transparent background (`activity_place_order.xml`)
+- [x] Synchronize bottom navigation transitions app-wide by overriding activity start/exit pending transitions with a smooth premium crossfade (`MainActivity.java`, `ProductsActivity.java`)
+- [x] Fix default placeholder profile silhouette icon tint, changing it from cyan to bright brand magenta (`#ED008C`) to match designer guidelines (`MainActivity.java`, `EditProfileActivity.java`)
+- [x] Verify Gradle compilation build

@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PrintXpress" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/premium_primary</item>
+        <item name="colorSecondary">@color/cmyk_magenta</item>
+        
+        <!-- Premium light mode status bar styling -->
+        <item name="android:statusBarColor">@color/premium_background_start</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.PrintXpress" parent="Base.Theme.PrintXpress" />
+
+    <style name="BottomNavTheme">
+        <item name="colorSecondaryContainer">#2600ADEF</item>
+    </style>
+
+    <style name="BottomNavActiveText">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/premium_cyan</item>
+    </style>
+
+    <style name="BottomNavInactiveText">
+        <item name="android:textSize">10sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+</resources>
